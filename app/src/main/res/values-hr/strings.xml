@@ -137,6 +137,8 @@
     <string name="private_space_unsupported">Privatni prostor zahtijeva Android 15 ili noviji</string>
     <string name="private_space_description">Privatni prostor omogućuje skrivanje aplikacija i podataka od glavnog profila. Aplikacije u Privatnom prostoru dostupne su samo kada je otključan.</string>
     <string name="settings">Postavke</string>
+    <string name="settings_recovery_title">Postavke vraćene na zadane vrijednosti</string>
+    <string name="settings_recovery_message">Datoteka postavki CClaunchera bila je oštećena i nije se mogla pročitati pa su vraćene zadane postavke. Ako imate sigurnosnu kopiju postavki, možete je uvesti iz Postavki.</string>
     <string name="accessibility_disclosure_title">Uslužba pristupačnosti CCLaunchera</string>
     <string name="accessibility_disclosure_data">Čemu ova usluga pristupa: nema sadržaja zaslona, nema pritisaka tipki, nema podataka aplikacija i nema osobnih podataka. Ništa se ne prikuplja i ništa ne napušta vaš uređaj.</string>
     <string name="accessibility_disclosure_disable">Ovu uslugu možete isključiti u bilo kojem trenutku u Postavkama Androida > Pristupačnost.</string>

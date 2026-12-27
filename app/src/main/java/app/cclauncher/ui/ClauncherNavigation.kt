@@ -24,6 +24,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.stringResource
 import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.viewmodel.navigation3.rememberViewModelStoreNavEntryDecorator
 import androidx.navigation3.runtime.NavEntry
@@ -33,10 +34,12 @@ import androidx.navigation3.runtime.rememberSaveableStateHolderNavEntryDecorator
 import androidx.navigation3.ui.NavDisplay
 import app.cclauncher.MainActivity
 import app.cclauncher.MainViewModel
+import app.cclauncher.R
 import app.cclauncher.data.Constants
 import app.cclauncher.data.WidgetConstants
 import app.cclauncher.helper.WidgetHelper
 import app.cclauncher.helper.showToast
+import app.cclauncher.ui.components.ConfirmationDialog
 import app.cclauncher.ui.components.snackbar.LauncherSnackbarHost
 import app.cclauncher.ui.components.snackbar.SnackbarManager
 import app.cclauncher.ui.screens.AppDrawerScreen
@@ -47,6 +50,7 @@ import app.cclauncher.ui.screens.WidgetPickerScreen
 import app.cclauncher.ui.theme.AnimationConfig
 import app.cclauncher.ui.util.SystemUIController
 import app.cclauncher.ui.viewmodels.SettingsViewModel
+import io.github.mlmgames.settings.core.datastore.settingsCorruptionEvents
 import kotlinx.coroutines.flow.collectLatest
 import org.koin.compose.koinInject
 import androidx.navigation3.runtime.NavKey
@@ -67,6 +71,18 @@ fun CLauncherNavigation(
 
     val snackbarManager: SnackbarManager = koinInject()
     val snackbarHostState = remember { SnackbarHostState() }
+    var showSettingsRecoveryDialog by remember { mutableStateOf(false) }
+
+    LaunchedEffect(Unit) {
+        settingsCorruptionEvents.collect { corruption ->
+            Log.w(
+                "CLauncherNavigation",
+                "Settings file was corrupted and restored to defaults: ${corruption.path}",
+                corruption.cause
+            )
+            showSettingsRecoveryDialog = true
+        }
+    }
 
     val backStack = rememberNavBackStack(LauncherDestination.Home) // can't set initial screen here since settings is async
 
@@ -327,6 +343,16 @@ fun CLauncherNavigation(
             popToHome()
         }
         didSyncHome = true
+    }
+
+    if (showSettingsRecoveryDialog) {
+        ConfirmationDialog(
+            title = stringResource(R.string.settings_recovery_title),
+            message = stringResource(R.string.settings_recovery_message),
+            confirmText = stringResource(android.R.string.ok),
+            onConfirm = { showSettingsRecoveryDialog = false },
+            onDismiss = { showSettingsRecoveryDialog = false }
+        )
     }
 }
 

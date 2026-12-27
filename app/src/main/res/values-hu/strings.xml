@@ -140,6 +140,8 @@
     <string name="private_space_unsupported">A Magánterülethez Android 15 vagy újabb szükséges</string>
     <string name="private_space_description">A Magánterület segítségével elrejthatja az alkalmazásokat és az adatokat a főprofil elől. A Magánterületen lévő alkalmazások csak akkor érhetők el, ha a terület nincs zárolva.</string>
     <string name="settings">Beállítások</string>
+    <string name="settings_recovery_title">Beállítások visszaállítva az alapértelmezettre</string>
+    <string name="settings_recovery_message">A CClauncher beállításfájlja sérült volt és nem lehetett beolvasni, ezért az alapértelmezett beállítások visszaálltak. Ha van biztonsági mentése a beállításokról, a Beállításokból importálhatja.</string>
     <string name="accessibility_disclosure_title">A CCLauncher akadálymentességi szolgáltatása</string>
     <string name="accessibility_disclosure_data">Mire fér ez a szolgáltatás: sem kijelzőtartalomra, sem billentyűleütésekre, sem alkalmazásadatokra, sem személyes adatokra. Semmi nem gyűjtődik, és semmi nem hagyja el az eszközödet.</string>
     <string name="accessibility_disclosure_disable">Ezt a szolgáltatást bármikor kikapcsolhatod az Android beállítások > Akadálymentesség menüpontban.</string>

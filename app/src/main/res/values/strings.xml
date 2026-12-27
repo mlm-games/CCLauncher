@@ -171,6 +171,8 @@
     <string name="private_space_unsupported">Private Space requires Android 15 or higher</string>
     <string name="private_space_description">Private Space allows you to hide apps and data from your main profile. Apps in Private Space are only accessible when it\'s unlocked.</string>
     <string name="settings">Settings</string>
+    <string name="settings_recovery_title">Settings restored to defaults</string>
+    <string name="settings_recovery_message">CClauncher\'s settings file was corrupted and could not be read, so default settings were restored. If you have a settings backup, you can import it from Settings.</string>
     <string name="setting_adjust_how_easily_swipe_gestures_are_triggered_desc">Adjust how easily swipe gestures are triggered</string>
     <string name="setting_align_app_names_on_the_home_screen_desc">Align app names on the home screen</string>
     <string name="setting_app_drawer_background_opacity">App Drawer Background Opacity</string>

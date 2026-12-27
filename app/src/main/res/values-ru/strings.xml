@@ -139,6 +139,8 @@
     <string name="private_space_unsupported">Для Личного пространства требуется Android 15 или новее</string>
     <string name="private_space_description">Личное пространство позволяет скрыть приложения и данные от основного профиля. Приложения в Личном пространстве доступны только пока оно разблокировано.</string>
     <string name="settings">Настройки</string>
+    <string name="settings_recovery_title">Настройки восстановлены по умолчанию</string>
+    <string name="settings_recovery_message">Файл настроек CClauncher был повреждён и не читался, поэтому были восстановлены настройки по умолчанию. Если у вас есть резервная копия настроек, её можно импортировать в разделе «Настройки».</string>
     <string name="accessibility_disclosure_title">Служба специальных возможностей CCLauncher</string>
     <string name="accessibility_disclosure_data">Что доступно этой службе: содержимое экрана, нажатия клавиш, данные приложений и личная информация — ничто из этого. Ничего не собирается и ничего не покидает ваше устройство.</string>
     <string name="accessibility_disclosure_disable">Службу можно отключить в любой момент: Настройки Android > Специальные возможности.</string>

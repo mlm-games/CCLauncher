@@ -137,6 +137,8 @@
     <string name="private_space_unsupported">Przestrzeń prywatna wymaga Androida 15 lub nowszego</string>
     <string name="private_space_description">Przestrzeń prywatna pozwala ukrywać aplikacje i dane przed profilem głównym. Aplikacje w Przestrzeni prywatnej są dostępne tylko po jej odblokowaniu.</string>
     <string name="settings">Ustawienia</string>
+    <string name="settings_recovery_title">Przywrócono ustawienia domyślne</string>
+    <string name="settings_recovery_message">Plik ustawień CClauncher był uszkodzony i nie można go było odczytać, więc przywrócono ustawienia domyślne. Jeśli masz kopię zapasową ustawień, możesz ją zaimportować w Ustawieniach.</string>
     <string name="accessibility_disclosure_title">Usługa ułatwień dostępu CCLaunchera</string>
     <string name="accessibility_disclosure_data">Do czego ta usługa ma dostęp: żadnej treści ekranu, żadnych naciśnięć klawiszy, żadnych danych aplikacji ani informacji osobistych. Nic nie jest zbierane i nic nie opuszcza urządzenia.</string>
     <string name="accessibility_disclosure_disable">Tę usługę możesz w każdej chwili wyłączyć w Ustawieniach Androida > Ułatwienia dostępu.</string>

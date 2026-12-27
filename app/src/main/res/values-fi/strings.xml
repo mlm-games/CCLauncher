@@ -130,6 +130,8 @@
     <string name="private_space_unsupported">Yksityinen tila vaatii Android 15 tai uudemman</string>
     <string name="private_space_description">Yksityisen tilan avulla voit piilottaa sovellukset ja tiedot pääprofiililtasi. Yksityisen tilan sovelluksiin pääsee vain, kun tila on avattu.</string>
     <string name="settings">Asetukset</string>
+    <string name="settings_recovery_title">Asetukset palautettu oletuksiin</string>
+    <string name="settings_recovery_message">CClauncherin asetustiedosto oli vioittunut eikä sitä voitu lukea, joten oletusasetukset palautettiin. Jos sinulla on asetusten varmuuskopio, voit tuoda sen Asetuksista.</string>
     <string name="accessibility_disclosure_title">CCLauncherin saavutettavuuspalvelu</string>
     <string name="accessibility_disclosure_data">Mitä tämä palvelu käyttää: ei näytön sisältöä, ei näppäinpainalluksia, ei sovellustietoja eikä henkilökohtaisia tietoja. Mitään ei kerätä eikä mitään poistu laitteeltasi.</string>
     <string name="accessibility_disclosure_disable">Voit poistaa tämän palvelun käytöstä milloin tahansa kohdassa Android-asetukset > Saavutettavuus.</string>

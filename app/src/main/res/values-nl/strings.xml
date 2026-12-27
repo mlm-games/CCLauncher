@@ -130,6 +130,8 @@
     <string name="private_space_unsupported">Privéruimte vereist Android 15 of hoger</string>
     <string name="private_space_description">Met Privéruimte kun je apps en gegevens verbergen voor je hoofdprofiel. Apps in Privéruimte zijn alleen toegankelijk wanneer die ontgrendeld is.</string>
     <string name="settings">Instellingen</string>
+    <string name="settings_recovery_title">Instellingen teruggezet naar standaard</string>
+    <string name="settings_recovery_message">Het instellingenbestand van CClauncher was beschadigd en kon niet worden gelezen, dus de standaardinstellingen zijn hersteld. Als je een back-up van de instellingen hebt, kun je die importeren via Instellingen.</string>
     <string name="accessibility_disclosure_title">Toegankelijkheidsdienst van CCLauncher</string>
     <string name="accessibility_disclosure_data">Wat deze dienst benadert: geen scherminhoud, geen toetsaanslagen, geen appgegevens en geen persoonlijke informatie. Er wordt niets verzameld en niets verlaat je apparaat.</string>
     <string name="accessibility_disclosure_disable">Je kunt deze dienst op elk moment uitschakelen in Android-instellingen > Toegankelijkheid.</string>

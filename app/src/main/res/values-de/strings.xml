@@ -139,6 +139,8 @@
     <string name="private_space_unsupported">Der Private Bereich erfordert Android 15 oder höher</string>
     <string name="private_space_description">Der Private Bereich ermöglicht es Ihnen, Apps und Daten vor Ihrem Hauptprofil zu verbergen. Apps im Privaten Bereich sind nur zugänglich, wenn dieser entsperrt ist.</string>
     <string name="settings">Einstellungen</string>
+    <string name="settings_recovery_title">Einstellungen auf Standard zurückgesetzt</string>
+    <string name="settings_recovery_message">Die Einstellungsdatei von CClauncher war beschädigt und konnte nicht gelesen werden, daher wurden die Standardeinstellungen wiederhergestellt. Wenn du eine Sicherung der Einstellungen hast, kannst du sie in den Einstellungen importieren.</string>
     <string name="accessibility_disclosure_title">CCLauncher-Bedienhilfe</string>
     <string name="accessibility_disclosure_data">Worauf dieser Dienst zugreift: auf keine Bildschirminhalte, keine Tastatureingaben, keine App-Daten und keine personenbezogenen Daten. Es wird nichts erhoben und nichts verlässt dein Gerät.</string>
     <string name="accessibility_disclosure_disable">Du kannst diesen Dienst jederzeit unter Android-Einstellungen > Bedienhilfe deaktivieren.</string>

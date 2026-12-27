@@ -130,6 +130,8 @@
     <string name="private_space_unsupported">המרחב הפרטי דורש Android 15 או גרסה חדשה יותר</string>
     <string name="private_space_description">מרחב פרטי מאפשר לך להסתיר אפליקציות ונתונים מהפרופיל הראשי שלך. אפליקציות במרחב הפרטי נגישות רק כשהוא פתוח.</string>
     <string name="settings">הגדרות</string>
+    <string name="settings_recovery_title">ההגדרות שוחזרו לברירת המחדל</string>
+    <string name="settings_recovery_message">קובץ ההגדרות של CClauncher היה פגום ולא ניתן היה לקרוא אותו, לכן ההגדרות המוגדרות כברירת מחדל שוחזרו. אם יש לך גיבוי של ההגדרות, תוכל לייבא אותו מההגדרות.</string>
     <string name="accessibility_disclosure_title">שירות הנגישות של CCLauncher</string>
     <string name="accessibility_disclosure_data">מה השירות הזה ניגש אליו: לא לתוכן מסך, לא להקשות מקלדת, לא לנתוני אפליקציות ולא למידע אישי. שום דבר לא נאסף ושום דבר אינו יוצא מהמכשיר שלך.</string>
     <string name="accessibility_disclosure_disable">ניתן לכבות את השירות הזה בכל עת בהגדרות Android > נגישות.</string>

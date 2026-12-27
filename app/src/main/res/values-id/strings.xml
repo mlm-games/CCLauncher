@@ -136,6 +136,8 @@
     <string name="private_space_unsupported">Ruang Pribadi memerlukan Android 15 atau lebih baru</string>
     <string name="private_space_description">Ruang Pribadi memungkinkan Anda menyembunyikan aplikasi dan data dari profil utama Anda. Aplikasi di Ruang Pribadi hanya dapat diakses saat ruang tersebut tidak terkunci.</string>
     <string name="settings">Pengaturan</string>
+    <string name="settings_recovery_title">Pengaturan dipulihkan ke bawaan</string>
+    <string name="settings_recovery_message">File pengaturan CClauncher rusak dan tidak dapat dibaca, jadi pengaturan bawaan dipulihkan. Jika Anda memiliki cadangan pengaturan, Anda dapat mengimpornya dari Pengaturan.</string>
     <string name="accessibility_disclosure_title">Layanan aksesibilitas CCLauncher</string>
     <string name="accessibility_disclosure_data">Yang diakses layanan ini: tidak ada konten layar, tidak ada ketukan tombol, tidak ada data aplikasi, dan tidak ada informasi pribadi. Tidak ada yang dikumpulkan dan tidak ada yang meninggalkan perangkat Anda.</string>
     <string name="accessibility_disclosure_disable">Anda dapat menonaktifkan layanan ini kapan saja di Setelan Android > Aksesibilitas.</string>

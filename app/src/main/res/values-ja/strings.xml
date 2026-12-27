@@ -137,6 +137,8 @@
     <string name="private_space_unsupported">プライベートスペースには Android 15 以降が必要です</string>
     <string name="private_space_description">プライベートスペースを使うと、メインプロフィールからアプリやデータを隠せます。プライベートスペース内のアプリは、ロックが解除されている間だけアクセスできます。</string>
     <string name="settings">設定</string>
+    <string name="settings_recovery_title">設定をデフォルトに戻しました</string>
+    <string name="settings_recovery_message">CClauncher の設定ファイルが破損して読み込めなかったため、デフォルト設定に戻しました。設定のバックアップがある場合は、設定からインポートできます。</string>
     <string name="accessibility_disclosure_title">CCLauncher のアクセシビリティサービス</string>
     <string name="accessibility_disclosure_data">このサービスがアクセスするのは画面の内容、キー入力、アプリのデータ、個人情報のいずれにも一切アクセスしません。収集されるものはなく、端末の外に出るものもありません。</string>
     <string name="accessibility_disclosure_disable">このサービスは Android の設定 > ユーザー補助でいつでも無効にできます。</string>

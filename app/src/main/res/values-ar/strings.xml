@@ -135,6 +135,8 @@
     <string name="private_space_unsupported">تتطلب المساحة الخاصة Android 15 أو أحدث</string>
     <string name="private_space_description">تتيح لك المساحة الخاصة إخفاء التطبيقات والبيانات عن ملفك الشخصي الرئيسي. لا يمكن الوصول إلى التطبيقات في المساحة الخاصة إلا أثناء فتحها.</string>
     <string name="settings">الإعدادات</string>
+    <string name="settings_recovery_title">تمت استعادة الإعدادات إلى الوضع الافتراضي</string>
+    <string name="settings_recovery_message">تلف ملف إعدادات CClauncher وتعذّرت قراءته، لذا تمت استعادة الإعدادات الافتراضية. إذا كانت لديك نسخة احتياطية من الإعدادات، يمكنك استيرادها من الإعدادات.</string>
     <string name="accessibility_disclosure_title">خدمة إتاحة الوصول في CCLauncher</string>
     <string name="accessibility_disclosure_data">ما الذي تصل إليه هذه الخدمة: لا محتوى الشاشة ولا ضغطات المفاتيح ولا بيانات التطبيقات ولا أي معلومات شخصية. لا يُجمع شيء ولا يغادر جهازك.</string>
     <string name="accessibility_disclosure_disable">يمكنك إيقاف هذه الخدمة في أي وقت من إعدادات Android > إمكانية الوصول.</string>

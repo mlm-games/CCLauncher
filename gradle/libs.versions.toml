@@ -21,7 +21,7 @@ androidbrowserhelper = "2.8.0"
 datastorePreferencesCore = "1.3.0"
 composeBom = "2026.12.00"
 apkDist = "0.5.3"
-kmpSettingsCore = "0.11.0"
+kmpSettingsCore = "0.11.1"
 ksp = "2.3.16"
 
 koinBom = "4.2.2"

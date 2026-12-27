@@ -138,6 +138,8 @@
     <string name="private_space_unsupported">Privat utrymme kräver Android 15 eller senare</string>
     <string name="private_space_description">Privat utrymme låter dölja appar och data från din huvudprofil. Appar i Privat utrymme är endast tillgängliga när det är upplåst.</string>
     <string name="settings">Inställningar</string>
+    <string name="settings_recovery_title">Inställningarna återställdes till standard</string>
+    <string name="settings_recovery_message">CClaunchers inställningsfil var skadad och kunde inte läsas, så standardinställningarna återställdes. Om du har en säkerhetskopia av inställningarna kan du importera den från Inställningar.</string>
     <string name="accessibility_disclosure_title">CCLaunchers tillgänglighetstjänst</string>
     <string name="accessibility_disclosure_data">Vad tjänsten kommer åt: inget skärminnehåll, inga tangenttryck, inga appdata och ingen personlig information. Inget samlas in och ingenting lämnar din enhet.</string>
     <string name="accessibility_disclosure_disable">Du kan inaktivera tjänsten när som helst i Android-inställningar > Tillgänglighet.</string>

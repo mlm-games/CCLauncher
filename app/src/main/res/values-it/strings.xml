@@ -139,6 +139,8 @@
     <string name="private_space_unsupported">Lo Spazio privato richiede Android 15 o successivo</string>
     <string name="private_space_description">Lo Spazio privato ti consente di nascondere app e dati dal profilo principale. Le app nello Spazio privato sono accessibili solo quando è sbloccato.</string>
     <string name="settings">Impostazioni</string>
+    <string name="settings_recovery_title">Impostazioni ripristinate ai valori predefiniti</string>
+    <string name="settings_recovery_message">Il file delle impostazioni di CClauncher era danneggiato e non è stato possibile leggerlo, quindi sono state ripristinate le impostazioni predefinite. Se hai un backup delle impostazioni, puoi importarlo da Impostazioni.</string>
     <string name="accessibility_disclosure_title">Servizio di accessibilità di CCLauncher</string>
     <string name="accessibility_disclosure_data">A cosa accede questo servizio: a nessun contenuto dello schermo, a nessun tasto premuto, a nessun dato delle app e a nessuna informazione personale. Non viene raccolto nulla e nulla lascia il tuo dispositivo.</string>
     <string name="accessibility_disclosure_disable">Puoi disattivare questo servizio in qualsiasi momento in Impostazioni Android > Accessibilità.</string>
